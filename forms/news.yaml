@@ -1,3 +1,6 @@
+- date: Dec 2026
+  text: |-
+    Our paper <a href="https://arxiv.org/pdf/2605.17284">CLAP</a>, which adapts end-to-end driving models to rare and challenging scenes through contrastive latent-space prompt optimization, was accepted and to appear in AAAI 2027.
 - date: Nov 2026
   text: |-
     Our work analyzing the misalignment problem in reasoning vision-language-action models (VLAs), led by Zihao Feng from USC, was accepted and to appear in NeurIPS 2026.

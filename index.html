@@ -370,7 +370,17 @@ Analytics"></a></div></noscript> -->
                     for (const category in publications) {
                         (publications[category] || []).forEach(p => all.push(p));
                     }
-                    all.sort((a, b) => String(b.time || "").localeCompare(String(a.time || "")));
+                    // Published papers come before preprints / under-review papers
+                    // (short venue "arXiv" or empty); within each group, newest first.
+                    const isPreprint = p => {
+                        const s = String((p.conference || {}).short || "").trim().toLowerCase();
+                        return s === "" || s === "arxiv";
+                    };
+                    all.sort((a, b) => {
+                        const pa = isPreprint(a) ? 1 : 0, pb = isPreprint(b) ? 1 : 0;
+                        if (pa !== pb) return pa - pb;
+                        return String(b.time || "").localeCompare(String(a.time || ""));
+                    });
 
                     // Research areas: one subsection per tag, listing papers flagged
                     // `highlight` whose `research_areas` include that tag. A paper with

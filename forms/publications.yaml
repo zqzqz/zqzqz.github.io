@@ -1,4 +1,24 @@
 conferences:
+- title: 'CLAP: Contrastive Latent-space Prompt Optimization for End-to-end Autonomous Driving'
+  authors:
+  - Ruiyang Zhu
+  - Yuehan He
+  - Boyuan Zheng
+  - Zesen Zhao
+  - Ahmad Chalhoub
+  - <strong>Qingzhao Zhang</strong>
+  - Z. Morley Mao
+  conference:
+    name: The 41st Annual AAAI Conference on Artificial Intelligence
+    short: AAAI '27
+  abstract: ''
+  citation: ''
+  linkToPaper: https://arxiv.org/pdf/2605.17284
+  linkToCode: ''
+  highlight: true
+  recent: true
+  research_areas: [physical-ai]
+  time: 2027-01
 - title: 'Say the Same, Act Differently: Diagnosing and Steering Text-Action Divergence in Reasoning VLAs'
   authors:
   - Zihao Feng
@@ -446,26 +466,6 @@ preprints:
   recent: true
   research_areas: [cp]
   time: 2026-09
-- title: 'CLAP: Contrastive Latent-space Prompt Optimization for End-to-end Autonomous Driving'
-  authors:
-  - Ruiyang Zhu
-  - Yuehan He
-  - Boyuan Zheng
-  - Zesen Zhao
-  - Ahmad Chalhoub
-  - <strong>Qingzhao Zhang</strong>
-  - Z. Morley Mao
-  conference:
-    name: arXiv.org e-Print archive
-    short: arXiv
-  abstract: ''
-  citation: ''
-  linkToPaper: https://arxiv.org/pdf/2605.17284
-  linkToCode: ''
-  highlight: true
-  recent: true
-  research_areas: [physical-ai]
-  time: 2026-05
 - title: Adversarial Trust Poisoning in Vehicular Collaborative Perception
   authors:
   - <u>Yutong Liu</u>
